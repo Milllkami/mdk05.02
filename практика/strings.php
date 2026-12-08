@@ -9,3 +9,15 @@ $str2 = "world";
 echo $str1 . ', ' . $str2 . '!', '<br>'; 
 echo "$str1  ,   $str2  !";
 ?>
+<h2>Обращение к символу</h2>
+<?php 
+echo $str1[0], ' - первый символ', '<br>';
+$sym = $str2[2];
+$str2[2] = 'Y';
+echo $str2;
+?>
+<h1>Длина строки</h1>
+<?php 
+$len = strlen($str1);
+echo "Длина строки str1 - $len символов";
+?>
